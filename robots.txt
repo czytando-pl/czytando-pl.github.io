@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://czytando-pl.github.io/sitemap.xml
